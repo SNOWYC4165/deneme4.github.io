@@ -6,38 +6,55 @@
     <title>İstanbul’un Fethi</title>
     <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@400;500&display=swap" rel="stylesheet">
     <style>
-        /* Genel stil */
-        body {
+        /* Genel Ayarlar */
+        * {
+            box-sizing: border-box;
             margin: 0;
             padding: 0;
+        }
+        body {
             font-family: 'Roboto', sans-serif;
-            background: linear-gradient(to bottom, #fff, #f5f5f5);
+            background: linear-gradient(to bottom, #fff, #f2f2f2);
             color: #222;
         }
 
         /* Header */
         header {
-            background: linear-gradient(90deg, #c8102e, #e63946);
+            position: relative;
+            height: 80vh;
+            background: url('https://upload.wikimedia.org/wikipedia/commons/thumb/3/3c/Mehmed_II_and_the_Fall_of_Constantinople.jpg/1280px-Mehmed_II_and_the_Fall_of_Constantinople.jpg') center/cover no-repeat;
+            display: flex;
+            align-items: center;
+            justify-content: center;
             color: white;
-            padding: 40px 20px;
             text-align: center;
-            box-shadow: 0 4px 10px rgba(0,0,0,0.3);
         }
-
+        header::after {
+            content: "";
+            position: absolute;
+            top:0;
+            left:0;
+            width:100%;
+            height:100%;
+            background-color: rgba(200,16,46,0.6);
+        }
         header h1 {
-            margin: 0;
-            font-size: 3rem;
+            position: relative;
+            font-size: 3.5rem;
             font-family: 'Playfair Display', serif;
-            text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
+            text-shadow: 2px 2px 8px rgba(0,0,0,0.7);
         }
 
+        /* Navigation */
         nav {
-            background-color: rgba(200, 16, 46, 0.9);
-            padding: 15px 0;
+            background-color: #e63946;
             text-align: center;
-            box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+            padding: 15px 0;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            position: sticky;
+            top:0;
+            z-index: 100;
         }
-
         nav a {
             color: white;
             margin: 0 20px;
@@ -45,44 +62,39 @@
             font-weight: 500;
             transition: 0.3s;
         }
-
         nav a:hover {
-            text-decoration: underline;
             color: #ffd6d6;
+            text-decoration: underline;
         }
 
-        /* Ana içerik */
+        /* Section Kartları */
         .content {
             max-width: 1000px;
-            margin: 40px auto;
+            margin: -100px auto 40px;
             padding: 0 20px;
         }
-
         section {
-            background-color: rgba(255,255,255,0.95);
-            padding: 30px 25px;
+            background: rgba(255,255,255,0.95);
+            padding: 40px 30px;
             margin-bottom: 30px;
-            border-radius: 15px;
-            box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+            border-radius: 20px;
+            box-shadow: 0 12px 25px rgba(0,0,0,0.15);
             transition: transform 0.3s, box-shadow 0.3s;
         }
-
         section:hover {
             transform: translateY(-5px);
-            box-shadow: 0 12px 30px rgba(0,0,0,0.25);
+            box-shadow: 0 16px 35px rgba(0,0,0,0.25);
         }
-
         section h2 {
             font-family: 'Playfair Display', serif;
             color: #c8102e;
-            margin-bottom: 15px;
-            font-size: 2rem;
+            margin-bottom: 20px;
+            font-size: 2.2rem;
         }
-
         section p {
-            line-height: 1.8;
+            line-height: 1.9;
+            margin-bottom: 20px;
             font-size: 1.1rem;
-            margin-bottom: 15px;
         }
 
         /* Footer */
@@ -91,7 +103,7 @@
             color: white;
             text-align: center;
             padding: 20px 0;
-            font-size: 0.9rem;
+            font-size: 0.95rem;
             box-shadow: 0 -4px 10px rgba(0,0,0,0.3);
         }
 
@@ -99,6 +111,7 @@
         @media(max-width:768px){
             header h1 {
                 font-size: 2.2rem;
+                padding: 0 10px;
             }
             nav a {
                 display: block;
@@ -115,48 +128,54 @@
     <nav>
         <a href="#tarihce">Tarihçe</a>
         <a href="#hazirlik">Hazırlıklar</a>
-        <a href="#fetih">Fetih</a>
-        <a href="#sonuc">Sonuç</a>
+        <a href="#fetih">Kuşatma ve Fetih</a>
+        <a href="#sonuc">Sonuç ve Etkileri</a>
     </nav>
 
     <div class="content">
         <section id="tarihce">
             <h2>Tarihçe</h2>
             <p>
-                İstanbul, tarihi boyunca hem Doğu’nun hem Batı’nın kapısı olarak eşsiz bir öneme sahip olmuştur. Antik çağlardan itibaren stratejik konumu ile dikkat çeken şehir, 330 yılında Roma İmparatoru I. Konstantin tarafından “Yeni Roma” adıyla başkent ilan edilmiştir. Zamanla Bizans İmparatorluğu’nun merkezi haline gelen şehir, dünyanın en görkemli surları ve eşsiz mimarisi ile tarihe damgasını vurmuştur.
+                İstanbul, tarih boyunca Doğu ve Batı arasında köprü görevi görmüş, eşsiz bir stratejik konuma sahip olmuştur. 330 yılında Roma İmparatoru I. Konstantin tarafından “Yeni Roma” adıyla başkent ilan edilmiş, zamanla Bizans İmparatorluğu’nun merkezi hâline gelmiştir. Şehrin görkemli surları, Ayasofya gibi mimari harikalar ve doğal limanları, onu tarihin en değerli şehirlerinden biri yapmıştır.
             </p>
             <p>
-                15. yüzyıl ortalarında, Osmanlı Padişahı II. Mehmet, sadece 21 yaşında olmasına rağmen genç yaşına rağmen büyük bir vizyon ile İstanbul’u fethetmeye karar vermiştir. Bu fetih, yalnızca Osmanlı Devleti’nin kaderini değil, tüm dünya tarihini değiştiren bir dönüm noktası olacaktır.
+                15. yüzyılın ortalarında, Osmanlı Padişahı II. Mehmet, sadece 21 yaşında olmasına rağmen bu büyük şehri fethetmeye karar vermiştir. Bu karar, Osmanlı’nın kaderini ve dünya tarihini değiştirecek bir dönüm noktasıdır.
             </p>
         </section>
 
         <section id="hazirlik">
             <h2>Hazırlıklar</h2>
             <p>
-                II. Mehmet, İstanbul’un fethi için kapsamlı bir hazırlık süreci başlatmıştır. Ordusunu güçlendirmiş, devasa toplar döktürmüş ve donanmasını modern tekniklerle donatmıştır. Şehrin ünlü surlarını aşmak için farklı stratejiler geliştirilmiş, kuşatma teknikleri titizlikle planlanmıştır.
+                II. Mehmet, İstanbul’un fethine hazırlanırken büyük bir strateji yürütmüştür. Ordusunu modernize etmiş, devasa toplar döktürmüş ve donanmasını güçlendirmiştir. Şehrin güçlü surlarını aşabilmek için farklı kuşatma teknikleri geliştirilmiş, karadan ve denizden eş zamanlı operasyonlar planlanmıştır.
             </p>
             <p>
-                Ayrıca psikolojik savaş da hazırlıkların bir parçası olmuştur. Şehrin savunmasını zayıflatmak için casuslar gönderilmiş, çeşitli diplomatik hamleler yapılmıştır. Tüm bu hazırlıklar, II. Mehmet’in ileri görüşlülüğünü ve stratejik zekâsını ortaya koymaktadır.
+                Ayrıca psikolojik savaş taktikleri de uygulanmıştır: Şehrin direncini kırmak için casuslar gönderilmiş, diplomatik yollarla şehrin dış desteği engellenmeye çalışılmıştır. Hazırlıklar, hem askeri hem de stratejik açıdan örnek teşkil eden bir planlamayı göstermektedir.
             </p>
         </section>
 
         <section id="fetih">
-            <h2>Fetih</h2>
+            <h2>Kuşatma ve Fetih</h2>
             <p>
-                6 Nisan 1453’te başlayan kuşatma, tarihin en dikkat çekici ve karmaşık askeri operasyonlarından biri olarak kayda geçmiştir. Osmanlı ordusu, karadan büyük toplarla surları dövmüş, denizden ise Haliç’e gemilerini karadan taşıyarak savunmayı şaşırtmıştır. Kuşatma süresince her gün stratejik hamleler yapılmış, karşılıklı saldırılar ve savunmalar büyük bir sabır ve planlama gerektirmiştir.
+                6 Nisan 1453’te başlayan kuşatma 53 gün sürmüş, tarihin en karmaşık ve dikkat çekici operasyonlarından biri olmuştur. Osmanlı ordusu, karadan büyük toplarla surları dövmüş, Haliç’e gemilerini karadan taşıyarak denizden baskın yapmıştır. Her gün farklı taktikler uygulanmış, karşılıklı saldırılar ve savunmalar büyük bir sabır ve zekâ gerektirmiştir.
             </p>
             <p>
-                29 Mayıs 1453 sabahı, Osmanlı askerleri surları aşmış ve şehir tamamen Osmanlı hâkimiyetine geçmiştir. Konstantinopolis’in düşüşü, Orta Çağ’ın sonunu simgeleyen tarihi bir dönüm noktası olarak kabul edilmektedir. Fetih, askeri zekâ, cesaret ve planlamanın birleşimiyle elde edilen büyük bir zaferdir.
+                29 Mayıs 1453 sabahı, Osmanlı askerleri surları aşmış ve şehir tamamen Osmanlı hâkimiyetine geçmiştir. Konstantinopolis’in düşüşü, Orta Çağ’ın sonunu ve Yeni Çağ’ın başlangıcını simgeleyen tarihi bir dönüm noktasıdır.
+            </p>
+            <p>
+                Kuşatma sırasında kullanılan dev toplar, Osmanlı mühendisliğinin ve teknolojisinin o dönemde ne kadar ileri olduğunu göstermektedir. Ayrıca şehir surlarındaki gediklerin açılması ve yoğun saldırılar, stratejik planlamanın zaferdeki önemini ortaya koymuştur.
             </p>
         </section>
 
         <section id="sonuc">
-            <h2>Sonuç</h2>
+            <h2>Sonuç ve Etkileri</h2>
             <p>
-                İstanbul’un fethi, sadece Osmanlı tarihini değil, dünya tarihini de derinden etkilemiştir. Bizans İmparatorluğu sona ermiş, Osmanlı Devleti ise İstanbul’u yeni başkenti yaparak Doğu ile Batı arasında stratejik bir güç merkezi hâline gelmiştir. Şehir, kültürel, ticari ve siyasi açıdan önemli bir merkez olmuş, Osmanlı’nın gücünü pekiştirmiştir.
+                İstanbul’un fethi, sadece Osmanlı tarihini değil, dünya tarihini de derinden etkilemiştir. Bizans İmparatorluğu sona ermiş, Osmanlı Devleti ise İstanbul’u başkent yaparak Doğu ve Batı arasında stratejik bir güç merkezi hâline gelmiştir.
             </p>
             <p>
-                Fetih sonrası İstanbul, imparatorluğun ekonomik ve kültürel kalbi olarak gelişmiş; mimarisi, camileri, sarayları ve surlarıyla efsaneleşmiştir. II. Mehmet’in vizyonu sayesinde İstanbul, sadece Osmanlı’nın değil, tüm dünyanın tarih sahnesinde kalıcı bir iz bırakmıştır.
+                Şehir, kültürel, ekonomik ve ticari açıdan büyük bir merkez haline gelmiş; Osmanlı’nın gücü pekişmiş, Avrupa ve Asya arasındaki dengeler değişmiştir. Fetih sonrası İstanbul, mimari ve kültürel açıdan bir başyapıt hâline gelmiş, Topkapı Sarayı, camiler ve çarşılar ile zenginleşmiştir.
+            </p>
+            <p>
+                II. Mehmet’in vizyonu sayesinde İstanbul, sadece Osmanlı’nın değil, dünya tarihinin de en önemli şehirlerinden biri olarak kalıcı bir miras bırakmıştır.
             </p>
         </section>
     </div>
